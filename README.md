@@ -1,3 +1,12 @@
+# IT Spend Analysis using Power BI  
+**Roll No:** 23F1000932  
+
+This repository contains a Power BI project that analyzes organizational IT expenditure across time, departments, regions, and cost categories. The objective of this project is to transform raw financial data into meaningful business insights using data modeling, DAX, and interactive dashboards.
+
+---
+
+## 📁 Files in Repository
+
 
 ---
 
